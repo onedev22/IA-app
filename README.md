@@ -1,3 +1,2 @@
 # IA-app
-# IA-app
-# IA-app
+# app de monitoreo con esp32 
